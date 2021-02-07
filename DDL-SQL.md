@@ -1,4 +1,4 @@
-Welcome to the shoppinglist-jdbc wiki!
+Dua tabel yang dibutuhkan:
 
 ```
 CREATE TABLE daftarbelanja (
